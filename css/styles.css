@@ -1,0 +1,14 @@
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+
+}
+.gallery-image{
+    width: 360px;
+    height: 200px;
+}
+.gallery-item{
+    margin: 12px;
+}
